@@ -1,4 +1,12 @@
+## 目录结构
+scripts : 一些有用的脚本
+t: 测试脚本
+devtools: 脚本
+m4: ?
+
+
 ## 代码量分布
+memached.c, slabs.c, items.c 是大头
 ```shell
 c4dev@sles12-zhangj52-dev:/c4_working/github/memcached> find *.c | xargs -n 1 -I {} xargs wc -l {}| sort -k 1 -n
 21 hash.c
