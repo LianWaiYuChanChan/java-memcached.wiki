@@ -63,6 +63,10 @@ static void settings_init(void) {
     settings.logger_buf_size = LOGGER_BUF_SIZE;
 }
 ```
+
+## 每个文件的基本介绍
+* trace.h: 好像是为debug用的，对里面宏的调用，我认为是可以忽略掉的，不影响任何代码行为。
+
 ## 看懂memcached的必备知识
 * pthread: https://hanbingyan.github.io/2016/03/07/pthread_on_linux/ 
 
