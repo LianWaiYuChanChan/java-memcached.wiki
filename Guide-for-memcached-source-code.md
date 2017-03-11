@@ -5,3 +5,6 @@ Some critical call stacks:
 
 ## 看懂memcached的必备知识
 * pthread: https://hanbingyan.github.io/2016/03/07/pthread_on_linux/ 
+
+## 官方资料
+* https://github.com/memcached/memcached/wiki/UserInternals 关于内存的组织结构。
