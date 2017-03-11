@@ -1,3 +1,29 @@
+## 代码量分布
+```shell
+c4dev@sles12-zhangj52-dev:/c4_working/github/memcached> find *.c | xargs -n 1 -I {} xargs wc -l {}| sort -k 1 -n
+21 hash.c
+26 globals.c
+29 sizes.c
+44 solaris_priv.c
+89 daemon.c
+102 timedrun.c
+124 murmur3_hash.c
+149 itoa_ljust.c
+155 cache.c
+180 bipbuffer.c
+190 sasl_defs.c
+196 util.c
+306 assoc.c
+375 stats.c
+431 jenkins_hash.c
+636 crawler.c
+751 logger.c
+763 thread.c
+1220 slabs.c
+1580 items.c
+2025 testapp.c
+6643 memcached.c
+```
 ## memcached.h/memached.c
 Some critical call stacks:
 * event_handler -> driver_machine -> try_read_command -> process_command.
