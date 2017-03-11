@@ -4,7 +4,7 @@ Some critical call stacks:
 * process_get_command -> item_get -> do_item_get -> assoc_find
 
 ## 内存组织结构
-   slabclass -> 1:n -> slab(page:default 1MB) -> chunks. 
+   slabclass -> 1:n -> slab(page:default 1MB) -> chunks. 代码中slabclass_t结构体的perslab指的是一个slab或者page中，有多少个chunk.
 
 ## 默认设置
    memcached.c: settings_init.
