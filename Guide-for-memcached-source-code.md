@@ -38,7 +38,7 @@ c4dev@sles12-zhangj52-dev:/c4_working/github/memcached> find *.c | xargs -n 1 -I
 ## memcached.h/memached.c
 Some critical call stacks:
 * event_handler -> driver_machine -> try_read_command -> process_command.
-* process_get_command -> item_get -> do_item_get -> assoc_find
+* process_get_command -> item_get(计算了Hash值) -> do_item_get -> assoc_find
 
 ## 内存组织结构
    slabclass -> 1:n -> slab(page:default 1MB) -> chunks (<=1MB). 代码中slabclass_t结构体的perslab指的是一个slab或者page中，有多少个chunk. Chunk里面存的数据，逻辑上讲，就是Item: Key+元数据+Value(数据).
