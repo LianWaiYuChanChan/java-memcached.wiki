@@ -1,8 +1,8 @@
 ## 目录结构
-scripts : 一些有用的脚本
-t: 测试脚本
-devtools: 脚本
-m4: ?
+* scripts : 一些有用的脚本
+* t: 测试脚本
+* devtools: 脚本
+* m4: ?
 
 
 ## 代码量分布
