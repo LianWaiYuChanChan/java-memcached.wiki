@@ -1,6 +1,7 @@
 ## 其他人的源码分析资料
 * https://github.com/Mudenng/inside-memcached 
 * http://files.cppblog.com/xguru/Memcached.pdf
+* http://www.programering.com/a/MzM3MjMwATU.html
 
 ## 目录结构
 * scripts : 一些有用的脚本
