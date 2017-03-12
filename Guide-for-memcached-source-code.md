@@ -2,6 +2,7 @@
 * https://github.com/Mudenng/inside-memcached 
 * http://files.cppblog.com/xguru/Memcached.pdf
 * http://www.programering.com/a/MzM3MjMwATU.html
+* http://prog3.com/sbdm/blog/initphp/article/category/3107757
 
 ## 目录结构
 * scripts : 一些有用的脚本
